@@ -17,7 +17,6 @@ const products = [
 ];
 
 const extras = [
-  { name: "Barras proteicas", image: "assets/final-catalog/EXTRAS BARRAS PROTEICAS.png", description: "Peanut Crunch y Salted Caramel · Keto · Sin gluten · Sin azúcar", priceLabel: "Caja x10", price: "$29.500" },
   { name: "Azúcar", image: "assets/final-catalog/EXTRAS AZUCAR.png", description: "Sobres individuales", priceLabel: "Por 1000 unidades", price: "$36.865,50" },
   { name: "Azúcar rubia", image: "assets/final-catalog/EXTRAS AZUCAR.png", description: "Sobres individuales", priceLabel: "Por 800 sobres", price: "$24.000" },
   { name: "Edulcorante", image: "assets/final-catalog/EXTRAS EDULCORANTE.png", description: "Bajas calorías", priceLabel: "Por 400 unidades", price: "$7.650" },
@@ -26,6 +25,7 @@ const extras = [
   { name: "Leche de Almendras Amande Liviana", image: "assets/final-catalog/EXTRAS AMANDE LIVIANA.png", description: "Bebida de almendras liviana", price: "$35.128", className: "extra-amande extra-amande-liviana" },
   { name: "Oatly", image: "assets/final-catalog/EXTRAS OATLY.jpg", description: "Bebida vegetal", price: "$52.326", className: "extra-oatly" },
   { name: "Water Coffee", image: "assets/final-catalog/EXTRAS WATER COFFEE.jpg", description: "Agua para café", price: "$12.396,70" },
+  { name: "Barras proteicas", image: "assets/final-catalog/EXTRAS BARRAS PROTEICAS.png", description: "Peanut Crunch y Salted Caramel · Keto · Sin gluten · Sin azúcar", priceLabel: "Caja x10", price: "$29.500" },
   { name: "Drip Bag", image: "assets/final-catalog/EXTRAS DRIP BAG.png", description: "Colombia o Brasil · Pack x5", price: "$8.690" },
   { name: "Rinza", image: "assets/final-catalog/EXTRAS RINZA.png", description: "Limpieza de máquina", price: "$51.595", className: "extra-cleaning" },
   { name: "Cafiza", image: "assets/final-catalog/EXTRAS CAFIZA.png", description: "Limpieza de espresso", price: "$38.530", className: "extra-cleaning extra-cafiza" },
