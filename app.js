@@ -17,6 +17,7 @@ const products = [
 ];
 
 const extras = [
+  { name: "Barras proteicas", image: "assets/final-catalog/EXTRAS BARRAS PROTEICAS.png", description: "Peanut Crunch y Salted Caramel · Keto · Sin gluten · Sin azúcar", priceLabel: "Caja x10", price: "$29.500" },
   { name: "Azúcar", image: "assets/final-catalog/EXTRAS AZUCAR.png", description: "Sobres individuales", priceLabel: "Por 1000 unidades", price: "$36.865,50" },
   { name: "Azúcar rubia", image: "assets/final-catalog/EXTRAS AZUCAR.png", description: "Sobres individuales", priceLabel: "Por 800 sobres", price: "$24.000" },
   { name: "Edulcorante", image: "assets/final-catalog/EXTRAS EDULCORANTE.png", description: "Bajas calorías", priceLabel: "Por 400 unidades", price: "$7.650" },
