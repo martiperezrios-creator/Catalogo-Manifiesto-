@@ -11,7 +11,12 @@ const products = [
   { name: "Honduras Piedra Habladora", image: "assets/final-catalog/cafe-estetica-grande/HONDURAS PIEDRA HABLADORA.png", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$25.900" },
   { name: "Manifiesto Blend I", image: "assets/final-catalog/cafe-estetica-grande/MANIFIESTO BLEND I.png", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$25.900" },
   { name: "Manifiesto Blend II", image: "assets/final-catalog/cafe-estetica-grande/MANIFIESTO BLEND II.png", methods: ["espresso"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$25.900" },
-  { name: "Perú Selva", image: "assets/final-catalog/cafe-estetica-grande/PERU SELVA.png", methods: ["filtrado"], profile: "balanceados", price250: "$15.000", price1000: "$40.000", suggested250: "$25.900" }
+  { name: "Perú Selva", image: "assets/final-catalog/cafe-estetica-grande/PERU SELVA.png", methods: ["filtrado"], profile: "balanceados", price250: "$15.000", price1000: "$40.000", suggested250: "$25.900" },
+  { name: "Brasil Irmas", image: "assets/final-catalog/cafe-estetica-grande/BRASIL IRMAS.png", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$29.000" },
+  { name: "Colombia Magdalena", image: "assets/final-catalog/cafe-estetica-grande/COLOMBIA MAGDALENA.png", methods: ["espresso","filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$29.000" },
+  { name: "Colombia Río Blanco", image: "assets/final-catalog/cafe-estetica-grande/COLOMBIA RIO BLANCO.png", methods: ["espresso","filtrado"], profile: "complejos", price250: "$19.000", price1000: "$60.000", suggested250: "$37.000" },
+  { name: "Indonesia Gayo", image: "assets/final-catalog/cafe-estetica-grande/INDONESIA GAYO.png", methods: ["filtrado"], profile: "frutales", price250: "$18.000", price1000: "$60.000", suggested250: "$35.900" },
+  { name: "Perú Rivasplata (L25)", image: "assets/final-catalog/cafe-estetica-grande/PERU RIVASPLATA L25.png", methods: ["filtrado"], profile: "complejos", price250: "$33.000", price1000: "$105.000", suggested250: "$65.000" }
 ];
 
 const extras = [
