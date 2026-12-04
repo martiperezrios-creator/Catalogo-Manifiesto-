@@ -321,6 +321,23 @@ h1 { font-size: clamp(3rem, 4.8vw, 5.7rem); line-height: .88; }
   white-space: nowrap;
 }
 
+.card-technical {
+  margin-top: .55rem;
+  padding: .35rem .6rem;
+  border: 1px solid rgba(30,28,25,.12);
+  border-radius: .65rem;
+  font-size: .78rem;
+}
+.card-technical summary { cursor: pointer; padding-block: .25rem; }
+.card-technical dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .35rem .75rem;
+  margin: .45rem 0 .25rem;
+}
+.card-technical dt { font-weight: 600; }
+.card-technical dd { margin: 0; }
+
 .accessories { padding: clamp(5rem, 8vw, 8rem) 3.5vw; background: #d8c6ae; border-top: 1px solid var(--line); }
 .accessories-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 3rem; }
 .accessories-heading .eyebrow { margin-bottom: 1rem; }

@@ -1,24 +1,24 @@
 const products = [
-  { name: "Brasil Bourbon", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Bourbon_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$24.000" },
-  { name: "Brasil Caracolillo", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Caracolillo_250gr.jpg", methods: ["espresso", "filtrado"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$24.000" },
-  { name: "Brasil Sertao", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Sertao_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$28.000" },
-  { name: "Colombia Descafeinado", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Descafeinado_250gr.jpg", methods: ["espresso", "filtrado"], profile: "clasicos", price250: "$18.000", price1000: "$55.000", suggested250: "$30.000" },
-  { name: "Colombia Huila", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Huila_250gr.jpg", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$26.000" },
-  { name: "Colombia Inza", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Inza_250gr.png", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$24.000" },
-  { name: "Colombia Santander", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Santander_250gr.jpg", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$26.000" },
+  { name: "Brasil Bourbon", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Bourbon_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$27.000" },
+  { name: "Brasil Caracolillo", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Caracolillo_250gr.jpg", methods: ["espresso", "filtrado"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$27.000" },
+  { name: "Brasil Sertao", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Sertao_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$29.000" },
+  { name: "Colombia Descafeinado", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Descafeinado_250gr.jpg", methods: ["espresso", "filtrado"], profile: "clasicos", price250: "$18.000", price1000: "$55.000", suggested250: "$34.000" },
+  { name: "Colombia Huila", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Huila_250gr.jpg", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$29.000" },
+  { name: "Colombia Inza", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Inza_250gr.png", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$29.000" },
+  { name: "Colombia Santander", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Santander_250gr.jpg", methods: ["espresso", "filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$25.900" },
   { name: "Etiopia Nancebo", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Etiopia_Nancebo_250gr.jpg", methods: ["filtrado"], profile: "frutales", price250: "$18.000", price1000: "$60.000", suggested250: "$36.000" },
-  { name: "Guatemala Oriente", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Guatemala_Oriente_250gr.jpg", methods: ["espresso", "filtrado"], profile: "frutales", price250: "$18.000", price1000: "$55.000", suggested250: "$30.000" },
-  { name: "Honduras Piedra Habladora", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Honduras_Piedra_Habladora_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$26.000" },
-  { name: "Manifiesto Blend I", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Manifiesto_I_Blends_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$26.000" },
-  { name: "Manifiesto Blend II", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Manifiesto_II_Blends_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$24.000" },
-  { name: "Perú Selva", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Peru_Selva_250gr.jpg", methods: ["filtrado"], profile: "balanceados", price250: "$15.000", price1000: "$40.000", suggested250: "$24.000" },
-  { name: "Brasil Irmas", image: "assets/final-catalog/cafe-estetica-grande/BRASIL IRMAS.png", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$24.000" },
-  { name: "Colombia Magdalena", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Magdalena_250gr.jpg", methods: ["espresso","filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$28.000" },
-  { name: "Colombia Río Blanco", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Rio_Blanco_250gr.png", methods: ["espresso","filtrado"], profile: "complejos", price250: "$19.000", price1000: "$60.000", suggested250: "$31.000" },
+  { name: "Guatemala Oriente", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Guatemala_Oriente_250gr.jpg", methods: ["espresso", "filtrado"], profile: "frutales", price250: "$18.000", price1000: "$55.000", suggested250: "$34.000" },
+  { name: "Honduras Piedra Habladora", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Honduras_Piedra_Habladora_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$29.000" },
+  { name: "Manifiesto Blend I", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Manifiesto_I_Blends_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$29.000" },
+  { name: "Manifiesto Blend II", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Manifiesto_II_Blends_250gr.jpg", methods: ["espresso"], profile: "clasicos", price250: "$15.000", price1000: "$40.000", suggested250: "$27.000" },
+  { name: "Perú Selva", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Peru_Selva_250gr.jpg", methods: ["filtrado"], profile: "balanceados", price250: "$15.000", price1000: "$40.000", suggested250: "$27.000" },
+  { name: "Brasil Irmas", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Brasil_Irmas_250gr.png", methods: ["espresso"], profile: "clasicos", price250: "$16.000", price1000: "$44.000", suggested250: "$29.000", technicalDetails: [["Región", "Minas Gerais"], ["Varietal", "Blend"], ["Beneficio", "Natural"], ["Altura", "1220 msnm"]] },
+  { name: "Colombia Magdalena", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Magdalena_250gr.jpg", methods: ["espresso","filtrado"], profile: "balanceados", price250: "$16.000", price1000: "$47.000", suggested250: "$29.000" },
+  { name: "Colombia Río Blanco", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Colombia_Rio_Blanco_250gr.png", methods: ["espresso","filtrado"], profile: "complejos", price250: "$19.000", price1000: "$60.000", suggested250: "$37.000" },
   { name: "Indonesia Gayo", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Indonesia_Gayo_250gr.png", methods: ["filtrado"], profile: "frutales", price250: "$18.000", price1000: "$60.000", suggested250: "$36.000" },
-  { name: "Perú Rivasplata (L25)", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Peru_Rivasplata_250gr.jpg", methods: ["filtrado"], profile: "complejos", price250: "$19.000", price1000: "$60.000", suggested250: "$36.000" },
+  { name: "Perú Rivasplata (L25)", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Peru_Rivasplata_250gr.jpg", methods: ["filtrado"], profile: "complejos", price250: "$19.000", price1000: "$60.000", suggested250: "$37.000" },
   { name: "Perú San Ignacio", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Peru_San_Ignacio_250gr.jpg", methods: [], profile: "", price250: "Consultar", price1000: "Consultar", suggested250: "$26.000" },
-  { name: "Vietnam Robusta", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Vietnam_Robusta_250gr.png", methods: ["espresso"], profile: "clasicos", price250: "$18.000", price1000: "$55.000", suggested250: "$30.000" }
+  { name: "Vietnam Robusta", image: "assets/final-catalog/cafe-estetica-grande/cajas-250g/Vietnam_Robusta_250gr.png", methods: ["espresso"], profile: "clasicos", price250: "$18.000", price1000: "$55.000", suggested250: "$34.000" }
 ];
 
 const extras = [
@@ -133,6 +133,12 @@ function render() {
         <span>Precio sugerido 250 g</span>
         <strong>${product.suggested250 || "Consultar"}</strong>
       </div>
+      ${product.technicalDetails ? `
+        <details class="card-technical">
+          <summary>Ficha técnica</summary>
+          <dl>${product.technicalDetails.map(([label, value]) => `<dt>${label}</dt><dd>${value}</dd>`).join("")}</dl>
+        </details>
+      ` : ""}
     </article>
   `).join("");
 
